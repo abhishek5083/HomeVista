@@ -226,6 +226,11 @@ app.use((req, res, next) => {
     res.locals.currUser = req.user || null;
     next();
 });
+// ================= HOME ROUTE =================
+
+app.get("/", (req, res) => {
+    res.redirect("/listings");
+});
 
 // ================= LISTING ROUTES =================
 
